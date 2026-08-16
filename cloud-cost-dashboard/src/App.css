@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    background:linear-gradient(135deg,#eef3ff,#f8fbff);
+}
+
+.app{
+    width:100%;
+    min-height:100vh;
+    padding:30px 40px;
+    box-sizing:border-box;
+}
+
+.dashboard{
+    width:100%;
+    max-width:1700px;
+    margin:auto;
+}
+
+.dashboard-title{
+    text-align:center;
+    font-size:48px;
+    font-weight:700;
+    color:#214a9a;
+    margin-bottom:40px;
+}
+
+
+.charts-container{
+    display:grid;
+    grid-template-columns:40% 60%;
+    gap:30px;
+    width:100%;
+}
+
+.chart-card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
